@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <style>
+        :root {
+            --bg-dark: #121212;
+            --card-bg: #1e1e1e;
+            --shopee-orange: #ee4d2d;
+            --shopee-hover: #ff5722;
+            --text-main: #ffffff;
+            --text-muted: #b0b0b0;
+        }
+
+        body {
+            width: 280px;
+            margin: 0;
+            padding: 20px;
+            background-color: var(--bg-dark);
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            color: var(--text-main);
+        }
+
+        .container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+
+        .header {
+            margin-bottom: 20px;
+        }
+
+        .header h2 {
+            font-size: 16px;
+            margin: 0;
+            letter-spacing: 1px;
+            color: var(--shopee-orange);
+            text-transform: uppercase;
+        }
+
+        .header p {
+            font-size: 11px;
+            margin: 5px 0 0;
+            color: var(--text-muted);
+        }
+
+        .status-card {
+            background: var(--card-bg);
+            width: 100%;
+            padding: 15px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+            margin-bottom: 20px;
+            border: 1px solid #333;
+        }
+
+        .status-dot {
+            height: 8px;
+            width: 8px;
+            background-color: #4caf50;
+            border-radius: 50%;
+            display: inline-block;
+            margin-right: 5px;
+            box-shadow: 0 0 8px #4caf50;
+        }
+
+        .btn-test {
+            width: 100%;
+            padding: 12px;
+            background: linear-gradient(135deg, var(--shopee-orange), #f66d52);
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 14px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 12px rgba(238, 77, 45, 0.2);
+        }
+
+        .btn-test:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 15px rgba(238, 77, 45, 0.4);
+            background: var(--shopee-hover);
+        }
+
+        .btn-test:active {
+            transform: translateY(0);
+        }
+
+        .footer {
+            font-size: 10px;
+            color: #444;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h2>Sentinel</h2>
+            <p>Shopee Seller Notification Monitor</p>
+        </div>
+
+        <div class="status-card">
+            <div style="font-size: 13px; margin-bottom: 10px;">
+                <span class="status-dot"></span> System Active
+            </div>
+            <div style="font-size: 11px; color: var(--text-muted);">
+                Monitoring Sidebar Real-time
+            </div>
+        </div>
+
+        <button id="testBtn" class="btn-test">TEST NOTIFICATION</button>
+        
+        <div class="footer">Refresh the page if errors occur.</div>
+    </div>
+    <script src="popup.js"></script>
+</body>
+</html>
